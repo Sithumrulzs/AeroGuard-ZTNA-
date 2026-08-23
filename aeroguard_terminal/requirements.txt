@@ -1,0 +1,5 @@
+pystray
+Pillow
+pyinstaller
+qrcode
+psutil
